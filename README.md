@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/881502e4-deb3-4232-beb3-713e859c1bc3" width="100%">
+  <img src=""C:\Users\1057528\Pictures\Atividade\217d61c3c3d3df62476e6afe0cd98c6b.jpeg"" width="100%">
 </p>
 
 <h1 align="center">👋 Olá, bem-vindo ao meu perfil!</h1>
