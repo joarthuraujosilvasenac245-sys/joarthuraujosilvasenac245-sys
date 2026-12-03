@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=""C:\Users\1057528\Pictures\Atividade\217d61c3c3d3df62476e6afe0cd98c6b.jpeg"" width="100%">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB9YAM-0m3pF2jhtcdm4VO5bBcVAEJuXQHum8Mh8AKz94q8AIxtPUeYRFC&s=10" width="100%">
 </p>
 
 <h1 align="center">👋 Olá, bem-vindo ao meu perfil!</h1>
